@@ -1,0 +1,1 @@
+#ACA CREAMOS LOS PERSONAJES Y COMO DICT y tambien el archivo pistas
